@@ -235,9 +235,11 @@ public class ExtendedSearchContext<T> : IExtendedSearchContext
 
             if (leftBys.Count == 0)
             {
-                leftBys = [.. byContextPairs.Keys
+                leftBys = [
+                    .. byContextPairs.Keys
                     .Except(currentByArray)
-                    .Where(by => !IsMissing(byContextPairs[by], by, searchOptions[by]))];
+                    .Where(by => !IsMissing(byContextPairs[by], by, searchOptions[by]))
+                ];
 
                 if (leftBys.Count == 0)
                     return true;

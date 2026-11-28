@@ -362,6 +362,10 @@ dotnet_diagnostic.S2187.severity = none
 
 dotnet_diagnostic.S2302.severity = warning
 
+# S2325: Methods and properties that don't access instance data should be static
+# Duplicates CA1822
+dotnet_diagnostic.S2325.severity = none
+
 dotnet_diagnostic.S2357.severity = warning
 
 dotnet_diagnostic.S2387.severity = warning
@@ -416,6 +420,9 @@ dotnet_diagnostic.S4052.severity = warning
 dotnet_diagnostic.S4070.severity = none
 
 dotnet_diagnostic.S4261.severity = warning
+
+# S6444: Pass a timeout to limit the execution time
+dotnet_diagnostic.S6444.severity = none
 
 # S6562: Always set the "DateTimeKind" when creating new "DateTime" instances
 dotnet_diagnostic.S6562.severity = none
