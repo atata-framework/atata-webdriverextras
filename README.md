@@ -10,7 +10,7 @@
 A set of C#/.NET extension methods and other extra classes for Selenium WebDriver.
 Is a part of [Atata Framework](https://atata.io).
 
-**[What's new in v4.0.0](https://github.com/atata-framework/atata-webdriverextras/releases/tag/v4.0.0)**
+**[What's new in v4.0.0](https://github.com/atata-framework/atata-webdriverextras/releases/tag/v4.1.0)**
 
 *The package targets .NET 8.0 and .NET Framework 4.6.2.*
 
